@@ -1,0 +1,19 @@
+/* Basic styles for public homepage */
+body {
+	background-color: #f9fafb;
+}
+
+.object-fit-cover {
+	object-fit: cover;
+}
+
+.stat-tile {
+	border: 1px solid rgba(0,0,0,0.05);
+}
+
+/* Responsive tweaks */
+@media (max-width: 576px) {
+	.navbar-brand { font-size: 1.1rem; }
+}
+
+
